@@ -1,0 +1,414 @@
+﻿Brand,Model_Name,CC,BHP,Mileage,Price,Type,Weight,Ratings
+Royal-Enfield,Royal Enfield Hunter 350,349.34,20.2,35,"1,49,900",Petrol,181.0,4.7
+Royal-Enfield,Royal Enfield Classic 350,349,20.2,34,"1,97,253",Petrol,195.0,4.7
+Royal-Enfield,Royal Enfield Continental GT 650,648,47,25,"3,25,653",Petrol,211.0,4.8
+Royal-Enfield,Royal Enfield Bullet 350,349,20.2,34,"1,76,625",Petrol,195.0,4.7
+Royal-Enfield,Royal Enfield Guerrilla 450,452,39.47,29,"2,39,000",Petrol,185.0,4.7
+Royal-Enfield,Royal Enfield Meteor 350,349.34,19.94,34,"2,08,191",Petrol,191.0,4.6
+Royal-Enfield,Royal Enfield Himalayan 450,452,39.47,30,"2,85,000",Petrol,196.0,4.7
+Royal-Enfield,Royal Enfield Shotgun 650,648,46.39,23,"3,67,202",Petrol,240.0,4.8
+Royal-Enfield,Royal Enfield Super Meteor 650,648,46.3,25,"3,71,767",Petrol,241.0,4.8
+Royal-Enfield,Royal Enfield Classic 650,647.95,46.39,26,"3,36,610",Petrol,243.0,4.4
+Royal-Enfield,Royal Enfield Goan Classic 350,349,20.2,33,"2,37,351",Petrol,197.0,4.8
+Royal-Enfield,Royal Enfield Interceptor 650,648,47,23,"3,09,310",Petrol,213.0,4.6
+Royal-Enfield,Royal Enfield Scram 440,443,25.4,29.5,"2,08,000",Petrol,196.0,4.2
+Royal-Enfield,Royal Enfield Bear 650,648,46.8,25,"3,46,330",Petrol,216.0,4.6
+Honda,Honda CB 125 Hornet,123.94,10.99,,"1,12,000",Petrol,124.0,4
+Honda,Honda SP 125,123.94,10.72,63,"94,221",Petrol,116.0,4.6
+Honda,Honda Activa,109.51,7.88,47,"83,873",Petrol,106.0,4.4
+Honda,Honda Shine,123.94,10.59,55,"86,591",Petrol,113.0,4.4
+Honda,Honda Unicorn,162.71,13,50,"1,20,751",Petrol,139.0,4.4
+Honda,Honda CB350,348.66,20.7,35,"2,14,505",Petrol,186.0,4.7
+Honda,Honda Activa 125,123.92,8.3,45,"99,653",Petrol,107.0,4.5
+Honda,Honda Activa e,0,,102,"1,17,076",EV,118.0,4.6
+Honda,Honda Hornet 2.0,184.4,17.03,45,"1,58,079",Petrol,142.0,4.2
+Honda,Honda SP160,162.71,13.27,50,"1,23,650",Petrol,138.0,4.5
+Honda,Honda Hness CB350,348.36,20.78,35,"2,10,410",Petrol,181.0,4.5
+Honda,Honda Shine 100,98.98,7.28,65,"69,171",Petrol,99.0,4.7
+Honda,Honda CB350RS,348.36,20.78,35,"2,15,981",Petrol,180.0,4.6
+Honda,Honda Dio,109.51,7.75,50.5,"79,375",Petrol,106.0,4.5
+Honda,Honda Dio 125,123.92,8.19,47,"98,829",Petrol,105.0,4.6
+Honda,Honda CB300R,286,30.7,31,"2,40,005",Petrol,146.0,4.7
+Honda,Honda NX200,184.4,17.03,42,"1,69,623",Petrol,148.0,4.6
+Honda,Honda Livo,109.51,8.67,60,"84,876",Petrol,112.0,4.4
+Honda,Honda CB200X,184.4,17.03,43,"1,51,118",Petrol,147.0,4.3
+Honda,Honda CBR650R,649,93.8,,"10,39,948",Petrol,209.0,4.7
+Honda,Honda Rebel 500,471,45.5,,"5,12,000",Petrol,191.0,4.7
+Honda,Honda CB300F Flex-Fuel,293.52,24.54,35,"1,70,006",Petrol,153.0,4.5
+Honda,Honda CB1000 Hornet,999,155,,"12,35,900",Petrol,211.0,5
+Honda,Honda NX500,471,46.9,,"5,90,000",Petrol,196.0,4.7
+Honda,Honda Goldwing Tour,1833,124.7,17.5,"39,77,917",Petrol,390.0,4.7
+Honda,Honda CB650R,649,93.8,,"9,59,974",Petrol,205.0,5
+Honda,Honda CB750 Hornet,755,90.5,,"8,59,500",Petrol,191.0,3
+Honda,Honda QC1,0,,80,"90,000",EV,89.5,4.4
+Honda,Honda X-ADV,745,57.79,,"11,90,023",Petrol,237.0,4.7
+Honda,Honda Transalp XL750,755,90.5,,"10,99,990",Petrol,208.0,5
+Bajaj,Bajaj Pulsar N160,164.82,15.68,46.5,"1,22,764",Petrol,154.0,4.6
+Bajaj,Bajaj Pulsar NS200,199.5,24.13,36,"1,45,006",Petrol,158.0,4.7
+Bajaj,Bajaj Pulsar NS400Z,373,39.4,32,"1,85,176",Petrol,174.0,4.6
+Bajaj,Bajaj Pulsar 125,124.4,11.64,50,"86,759",Petrol,140.0,4.4
+Bajaj,Bajaj Pulsar NS125,124.45,11.8,47.5,"1,03,254",Petrol,144.0,4.5
+Bajaj,Bajaj Pulsar 150,149.5,13.8,46,"1,17,241",Petrol,148.0,4.5
+Bajaj,Bajaj Pulsar NS160,160.3,17.03,43,"1,31,671",Petrol,152.0,4.6
+Bajaj,Bajaj Pulsar RS 200,199.5,24.1,35,"1,86,568",Petrol,167.0,4.7
+Bajaj,Bajaj Dominar 400,373.3,39.42,29,"2,37,812",Petrol,193.0,4.7
+Bajaj,Bajaj Chetak,0,,127,"1,04,713",EV,,3.8
+Bajaj,Bajaj Pulsar N125,124.58,11.83,57,"94,743",Petrol,125.0,4.5
+Bajaj,Bajaj Pulsar 220 F,220,20.11,40,"1,38,752",Petrol,160.0,4.7
+Bajaj,Bajaj Pulsar N250,249,24.1,39,"1,44,940",Petrol,162.0,4.6
+Bajaj,Bajaj Freedom,125,9.3,88,"93,280",CNG,149.0,4.6
+Bajaj,Bajaj Dominar 250,248.8,26.63,32,"1,92,275",Petrol,180.0,4.5
+Bajaj,Bajaj Platina 100,102,7.79,75,"71,649",Petrol,117.0,4.5
+Bajaj,Bajaj Platina 110,115.45,8.48,70,"75,437",Petrol,119.0,4.4
+Bajaj,Bajaj CT 110,115.45,8.48,66,"73,104",Petrol,127.0,4.3
+Bajaj,Bajaj Avenger Street 160,160,14.79,45,"1,21,668",Petrol,156.0,4.4
+Bajaj,Bajaj Avenger Cruise 220,220,18.76,39,"1,48,911",Petrol,163.0,4.4
+Bajaj,Bajaj Avenger Street 220,220,18.76,40,"1,43,998",Petrol,163.0,4.6
+TVS,TVS Apache RTR 160,159.7,15.82,50,"1,18,142",Petrol,137.0,4.5
+TVS,TVS Raider 125,124.8,11.2,58,"90,094",Petrol,123.0,4.4
+TVS,TVS Jupiter,113.3,7.91,49,"81,853",Petrol,105.0,4.6
+TVS,TVS Ronin,225.9,20.1,41,"1,35,551",Petrol,159.0,4.6
+TVS,TVS Ntorq 125,124.8,9.25,45.5,"94,645",Petrol,118.0,4.4
+TVS,TVS Apache RTR 160 4V,159.7,17.31,45,"1,23,670",Petrol,144.0,4.5
+TVS,TVS Jupiter 125,124.8,8.04,49,"89,279",Petrol,108.0,4
+TVS,TVS Apache RR 310,312.2,37.48,33,"2,78,063",Petrol,174.0,4.7
+TVS,TVS iQube,0,,94,"1,08,161",EV,115.0,3.6
+TVS,TVS Apache RTR 200 4V,197.75,20.54,39,"1,49,912",Petrol,152.0,4.5
+TVS,TVS Sport,109.7,8.08,69,"66,318",Petrol,112.0,4.4
+TVS,TVS Apache RTR 180,177.4,16.78,41,"1,35,619",Petrol,140.0,4.6
+TVS,TVS XL 100 Heavy Duty,99.7,4.3,55,"46,470",Petrol,88.0,4.4
+TVS,TVS Radeon,109.7,8.08,62,"75,607",Petrol,113.0,4.4
+TVS,TVS Star City Plus,109.7,8.08,70,"74,808",Petrol,115.0,4.4
+TVS,TVS Apache RTR 310,312.12,35.08,30.5,"2,39,990",Petrol,169.0,
+TVS,TVS Zest 110,109.7,7.71,45,"75,548",Petrol,103.0,4.2
+TVS,TVS XL 100 Comfort,99.7,4.3,55,"46,728",Petrol,86.0,4.2
+TVS,TVS X,0,,140,"2,63,880",EV,,3.4
+Yamaha,Yamaha R15 V4,155,18.1,46.5,"1,85,255",Petrol,141.0,4.8
+Yamaha,Yamaha MT 15 V2,155,18.1,48,"1,70,583",Petrol,141.0,4.7
+Yamaha,Yamaha FZS FI V4,149,12.2,50,"1,31,283",Petrol,136.0,4.6
+Yamaha,Yamaha FZ S Hybrid,149,12.2,53,"1,45,384",Petrol,136.0,4.7
+Yamaha,Yamaha Ray ZR 125,125,8.04,48,"81,471",Petrol,99.0,4.4
+Yamaha,Yamaha Aerox 155,155,14.75,41,"1,50,882",Petrol,126.0,4.6
+Yamaha,Yamaha FZ S FI,149,12.2,45,"1,23,485",Petrol,135.0,4.3
+Yamaha,Yamaha FZ X Hybrid,149,12.2,48,"1,49,990",Petrol,141.0,4.9
+Yamaha,Yamaha FZ X,149,12.2,48,"1,39,092",Petrol,139.0,3.9
+Yamaha,Yamaha YZF-R3,321,41.4,29,"3,60,278",Petrol,169.0,3.5
+Yamaha,Yamaha MT-03,321,41.4,35,"3,50,278",Petrol,167.0,4.1
+Yamaha,Yamaha FZ FI,149,12.2,45.5,"1,17,842",Petrol,135.0,4.6
+Yamaha,Yamaha R15S,155,18.1,47,"1,68,355",Petrol,142.0,4.8
+Yamaha,Yamaha Fascino 125,125,8.04,50,"83,568",Petrol,99.0,4.3
+Hero,Hero Xtreme 125R,124.7,11.4,58,"99,123",Petrol,136.0,4.6
+Hero,Hero Splendor Plus,97.2,7.91,62,"79,121",Petrol,112.0,4.6
+Hero,Hero Xtreme 250R,249.03,29.5,37,"1,79,999",Petrol,167.7,4.8
+Hero,Hero HF Deluxe,97.2,7.91,71,"59,416",Petrol,110.0,4.5
+Hero,Hero Splendor Plus Xtec,97.2,7.9,65,"80,750",Petrol,112.0,4.6
+Hero,Hero Xpulse 210,210,24.2,38,"1,75,800",Petrol,168.0,4.6
+Hero,Hero Xtreme 160R,163.2,14.79,49,"1,13,211",Petrol,139.5,4.4
+Hero,Hero Xpulse 200 4V,199.6,18.9,32,"1,51,235",Petrol,159.0,4.5
+Hero,Hero Destini 125,124.6,9,55,"81,337",Petrol,115.0,4.7
+Hero,Hero Glamour,124.7,10.39,55,"87,110",Petrol,121.3,4.1
+Hero,Hero Super Splendor Xtec,124.7,10.72,61,"87,877",Petrol,122.0,4.5
+Hero,Hero Xoom 125,124.6,9.8,48,"88,468",Petrol,120.0,4.5
+Hero,Hero Xtreme 160R 4V,163.2,16.6,45,"1,41,135",Petrol,145.0,4.7
+Hero,Hero Passion Plus,97.2,7.91,60,"81,837",Petrol,115.0,4.6
+Hero,Hero Mavrick 440,440,27,32,"1,99,500",Petrol,191.0,4.8
+Hero,Hero Pleasure +,110.9,8,50,"70,611",Petrol,104.0,4.5
+Hero,Hero Karizma XMR,210,25.15,35,"1,99,750",Petrol,163.5,4.5
+Hero,Hero Xoom 110,110.9,8.05,45,"76,212",Petrol,108.0,4.4
+Hero,Hero Glamour Xtec,124.7,10.72,54,"90,471",Petrol,122.0,4.1
+Hero,Hero Xoom 160,156,14.6,40,"1,48,500",Petrol,142.0,4.8
+Hero,Hero Pleasure + Xtec,110.9,8,50,"79,834",Petrol,106.0,3.8
+Hero,Hero Destini Prime,124.6,9,50,"75,971",Petrol,115.0,4.6
+Kawasaki,Kawasaki Z900,948,122,21,"9,52,000",Petrol,213.0,4.8
+Kawasaki,Kawasaki Ninja ZX-10R,998,200.21,18,"18,50,000",Petrol,207.0,4.9
+Kawasaki,Kawasaki Ninja 300,296,38.88,26,"3,43,000",Petrol,179.0,4.4
+Kawasaki,Kawasaki W175,177,12.8,40,"1,22,014",Petrol,135.0,4.2
+Kawasaki,Kawasaki Ninja ZX-6R,636,122.03,21.5,"11,53,000",Petrol,198.0,4.9
+Kawasaki,Kawasaki Z650,649,67.31,27,"6,65,234",Petrol,191.0,4.9
+Kawasaki,Kawasaki Ninja 500,451,44.7,23.5,"5,29,000",Petrol,171.0,4.9
+Kawasaki,Kawasaki Ninja H2 SX,998,197.2,27.5,"32,91,000",Petrol,266.0,4.7
+Kawasaki,Kawasaki Ninja ZX-4R,399,76.4,21.5,"8,79,000",Petrol,189.0,4.8
+Kawasaki,Kawasaki Ninja 650,649,67.3,,"7,27,000",Petrol,196.0,4.5
+Kawasaki,Kawasaki Eliminator,451,44.7,29,"5,62,193",Petrol,176.0,4.6
+Kawasaki,Kawasaki Vulcan S,649,59.94,,"7,10,000",Petrol,235.0,3.8
+Kawasaki,Kawasaki Versys-X 300,296,38.8,,"3,79,900",Petrol,179.0,4
+Kawasaki,Kawasaki Versys 650,649,65.7,,"7,93,000",Petrol,218.0,4
+Kawasaki,Kawasaki Z H2,998,197.26,,"23,48,184",Petrol,239.0,4.7
+Kawasaki,Kawasaki Ninja ZX-4RR,399,78.7,,"9,42,000",Petrol,189.0,5
+Kawasaki,Kawasaki KLX 230,233,17.8,,"3,30,000",Petrol,139.0,3.7
+Kawasaki,Kawasaki Ninja H2 SX SE,998,197.2,,"32,95,065",Petrol,268.0,5
+Kawasaki,Kawasaki Ninja 1100SX,1099,134.1,,"13,49,000",Petrol,238.0,5
+Kawasaki,Kawasaki Z650RS,649,67.31,,"7,20,000",Petrol,192.0,4.6
+Kawasaki,Kawasaki Z900RS,948,109.96,,"17,47,000",Petrol,215.0,5
+Kawasaki,Kawasaki Versys 1100,1099,132.76,,"12,90,000",Petrol,257.0,4
+Kawasaki,Kawasaki KLX450R,449,,,"8,99,000",Petrol,126.0,4.5
+Kawasaki,Kawasaki KX65,64,,,"3,12,000",Petrol,60.0,5
+Kawasaki,Kawasaki KLX110R L,112,,,"3,12,000",Petrol,76.0,5
+Kawasaki,Kawasaki KLX 140R F,144,11.1,,"4,11,000",Petrol,99.0,
+Kawasaki,Kawasaki KX450,449,,,"9,28,000",Petrol,110.2,5
+Kawasaki,Kawasaki KX250,249,,,"8,47,000",Petrol,108.0,
+Kawasaki,Kawasaki KX112,112,,,"4,87,800",Petrol,77.0,4.5
+Kawasaki,Kawasaki KLX 300R,292,28.6,,"5,60,000",Petrol,128.0,
+Kawasaki,Kawasaki KLX230RS,233,19.57,,"5,21,000",Petrol,115.0,5
+Kawasaki,Kawasaki KX 85,84,,,"4,20,000",Petrol,74.6,5
+KTM,KTM 200 Duke,199.5,24.67,35,"2,07,299",Petrol,159.0,4.7
+KTM,KTM 250 Duke,249.07,30.57,30,"2,30,489",Petrol,162.8,4.8
+KTM,KTM 390 Duke,398.63,45.3,30,"2,97,251",Petrol,168.3,4.8
+KTM,KTM 390 Adventure,398.63,45.3,28.5,"3,68,299",Petrol,182.0,4.8
+KTM,KTM 1390 Super Duke R,1350,187.7,30,"22,95,800",Petrol,210.0,4.5
+KTM,KTM RC 390,373.27,42.9,29,"3,23,022",Petrol,172.0,4.7
+KTM,KTM RC 200,199.5,24.6,35,"2,33,825",Petrol,160.0,4.5
+KTM,KTM 250 Adventure,248.76,30.5,,"2,60,858",Petrol,177.0,3.8
+KTM,KTM 390 Adventure X,398.63,45.3,,"2,92,299",Petrol,181.0,4.6
+KTM,KTM 390 Enduro R,398.63,45.37,47,"3,39,783",Petrol,177.0,4.5
+KTM,KTM 890 Duke R,889,119,,"14,50,000",Petrol,180.0,4.4
+KTM,KTM 390 Adventure [2024],373.27,42.9,28,"3,41,878",Petrol,177.0,4.7
+KTM,KTM 250 Adventure [2024],248.76,29.63,30.5,"2,46,651",Petrol,177.0,4.7
+KTM,KTM 390 Adventure X [2024],373.27,42.9,32,"2,83,797",Petrol,177.0,4.7
+KTM,KTM 1290 Super Adventure S,1301,158,,"22,73,900",Petrol,250.0,5
+KTM,KTM 85 SX,84.9,15.5,,"6,69,000",Petrol,75.0,3
+KTM,KTM 890 Adventure R,889,103,,"15,80,000",Petrol,215.0,5
+KTM,KTM 450 SX-F,449.9,62.1,,"10,25,000",Petrol,107.0,
+KTM,KTM 50 SX,49.9,5.3,,"4,75,000",Petrol,45.0,3.7
+KTM,KTM 350 EXC-F,349.7,44.3,,"12,95,800",Petrol,103.2,4
+KTM,KTM 65 SX,64.9,11.2,,"5,46,500",Petrol,62.0,
+KTM,KTM 250 SX-F,249.9,46.1,,"9,58,000",Petrol,104.0,
+Suzuki,Suzuki Access 125,124,8.3,47,"85,061",Petrol,106.0,4.6
+Suzuki,Suzuki Burgman Street 125,124,8.58,50,"96,955",Petrol,110.0,4.5
+Suzuki,Suzuki V-Strom SX,249,26.1,36,"2,18,456",Petrol,167.0,4.7
+Suzuki,Suzuki Gixxer SF,155,13.4,45,"1,48,276",Petrol,148.0,4.5
+Suzuki,Suzuki Hayabusa,1340,190,17,"16,90,000",Petrol,266.0,4.6
+Suzuki,Suzuki Avenis 125,124.3,8.58,50,"93,862",Petrol,106.0,4.6
+Suzuki,Suzuki Gixxer,155,13.41,45,"1,38,772",Petrol,141.0,4.4
+Suzuki,Suzuki Gixxer SF 250,249,26.13,36,"2,09,057",Petrol,161.0,4.6
+Suzuki,Suzuki Gixxer 250,249,26.13,35,"2,00,052",Petrol,156.0,4.7
+Suzuki,Suzuki GSX-8R,776,81.8,,"9,25,000",Petrol,205.0,
+Suzuki,Suzuki Gixxer SF 250 Flex Fuel,249,26.13,33,"2,17,624",Petrol,161.0,4.7
+Suzuki,Suzuki Katana,999,150.19,,"13,62,969",Petrol,217.0,4.9
+Suzuki,Suzuki V-Strom 800 DE,776,83,,"10,30,000",Petrol,232.0,
+Triumph,Triumph Speed 400,398.15,39.5,30,"2,46,374",Petrol,176.0,4.7
+Triumph,Triumph Speed T4,398.15,30.6,29,"1,99,157",Petrol,180.0,4.6
+Triumph,Triumph Scrambler 400 X,398.15,39.5,27,"2,67,352",Petrol,185.0,4.8
+Triumph,Triumph Rocket 3,2458,165,15,"22,48,153",Petrol,304.0,4.7
+Triumph,Triumph Scrambler 400 XC,398,39.5,26,"2,94,304",Petrol,190.0,4.9
+Triumph,Triumph Street Triple RS,765,128.2,,"11,81,410",Petrol,166.0,4.7
+Triumph,Triumph Trident 660,660,80,20,"8,64,000",Petrol,189.0,5
+Triumph,Triumph Daytona 660,660,93.87,,"9,72,450",Petrol,201.0,4.4
+Triumph,Triumph Bonneville Bobber,1200,76.9,,"12,05,000",Petrol,251.0,4.6
+Triumph,Triumph Tiger 900,888,106.5,,"14,40,000",Petrol,219.0,5
+Triumph,Triumph Street Triple R,765,118.4,,"10,17,000",Petrol,168.0,4.9
+Triumph,Triumph Speed Twin 900,900,64,,"9,09,000",Petrol,216.0,4
+Triumph,Triumph Speed Triple 1200 RS,1160,180.5,,"20,39,000",Petrol,199.0,
+Triumph,Triumph Scrambler 900,900,64.1,,"9,59,000",Petrol,223.0,4.9
+Triumph,Triumph Bonneville T100,900,64.1,,"10,19,000",Petrol,228.0,5
+Triumph,Triumph Tiger 1200,1160,148,,"19,38,990",Petrol,245.0,4.8
+Triumph,Triumph Speed Twin 1200,1200,103.5,,"12,95,000",Petrol,216.0,4.5
+Triumph,Triumph Tiger Sport 660,660,80,,"9,45,000",Petrol,206.0,4.6
+Triumph,Triumph Bonneville T120,1200,78.9,,"11,39,000",Petrol,236.0,4
+Triumph,Triumph Bonneville Speedmaster,1200,76.9,,"12,05,000",Petrol,263.0,5
+Triumph,Triumph Scrambler 1200,1200,89,,"11,83,000",Petrol,228.0,4
+Ampere,Ampere Reo,0,,70,"59,000",EV,70.3,4.6
+Ampere,Ampere Magnus,0,,95,"84,999",EV,108.0,3
+Ampere,Ampere Nexus,0,,105,"1,19,900",EV,,4.6
+Aprilia,Aprilia RS 457,457,46.9,25,"4,20,020",Petrol,175.0,4.8
+Aprilia,Aprilia SR 175,174.7,13.08,,"1,28,322",Petrol,,4.8
+Aprilia,Aprilia Tuono 457,457,46.9,,"3,95,018",Petrol,175.0,4.6
+Aprilia,Aprilia SR 160,160.03,11.11,35,"1,32,820",Petrol,118.0,3.6
+Aprilia,Aprilia SR 125,124.45,10.46,40,"1,22,314",Petrol,118.0,4.5
+Aprilia,Aprilia RS 660,659,98.56,,"17,74,000",Petrol,183.0,4.3
+Aprilia,Aprilia RSV4 1100 Factory,1099,213.89,,"31,26,000",Petrol,202.0,5
+Aprilia,Aprilia SXR 160,160.03,10.94,35,"1,45,481",Petrol,129.0,3.9
+Aprilia,Aprilia Storm 125,124.45,9.97,40,"1,16,806",Petrol,118.0,4.5
+Aprilia,Aprilia SXR 125,124.45,9.48,,"1,34,109",Petrol,129.0,3.9
+Aprilia,Aprilia Tuareg 660,659,79.12,,"18,85,000",Petrol,204.0,4
+Aprilia,Aprilia Tuono 660,659,93.87,,"17,44,000",Petrol,183.0,5
+Ather,Ather Rizta,0,,123,"1,30,678",EV,125.0,4.7
+Ather,Ather 450X,0,,126,"1,55,748",EV,108.0,4
+Ather,Ather 450S,0,,115,"1,41,032",EV,108.0,4.5
+Ather,Ather 450 Apex,0,,157,"1,91,670",EV,111.6,4.4
+Benelli,Benelli TRK 502X,500,46.8,26,"6,80,000",Petrol,235.0,5
+Benelli,Benelli 502C,500,46.8,,"5,25,000",Petrol,216.0,4.7
+Benelli,Benelli TRK 502,500,46.8,,"6,30,000",Petrol,228.0,5
+Benelli,Benelli Leoncino 500,500,46.8,,"4,98,974",Petrol,207.0,5
+BGauss,BGauss C12,0,,85,"99,990",EV,106.0,4.5
+BGauss,BGauss BG RUV 350,0,,105,"1,19,402",EV,116.0,4.9
+BMW,BMW G310 RR,312.12,33.5,30,"3,05,000",Petrol,174.0,4.7
+BMW,BMW S1000RR,999,206.51,27,"21,30,000",Petrol,197.0,4.8
+BMW,BMW M 1000 RR,999,209.19,40,"49,00,000",Petrol,192.0,4.8
+BMW,BMW R 1250 GS,1254,134.1,,"20,55,000",Petrol,249.0,5
+BMW,BMW CE 02,0,,108,"4,49,900",EV,142.0,3.9
+BMW,BMW F850 GS,853,93.87,,"12,95,000",Petrol,233.0,4.9
+BMW,BMW C 400 GT,350,33.5,,"11,75,000",Petrol,214.0,5
+BMW,BMW S 1000 R,999,162.26,,"19,00,000",Petrol,199.0,4.6
+BMW,BMW R 1250 GS Adventure,1254,134.1,,"22,50,000",Petrol,268.0,4.9
+BMW,BMW R 1300 GS,1300,145,,"21,20,000",Petrol,237.0,5
+BMW,BMW CE 04,0,,130,"15,25,000",EV,231.0,5
+BMW,BMW R 12 nine T,1170,107.5,,"21,10,000",Petrol,220.0,4.8
+BMW,BMW F 900 GS,895,103.25,,"13,90,000",Petrol,219.0,4.8
+BMW,BMW F 900 GS Adventure,895,103.25,,"15,10,000",Petrol,209.0,5
+BMW,BMW R 1300 GS Adventure,1300,143.4,,"23,35,000",Petrol,269.0,5
+BMW,BMW M 1000 R,999,206.5,,"33,00,000",Petrol,199.0,5
+BMW,BMW R18,1802,89.84,,"32,50,000",Petrol,427.0,4.6
+BMW,BMW R 12,1170,93.7,,"20,10,000",Petrol,227.0,4
+BMW,BMW K 1600,1649,158,,"33,32,775",Petrol,344.0,5
+BMW,BMW S 1000 XR,999,167.62,,"22,95,000",Petrol,227.0,4.5
+BMW,BMW M 1000 XR,999,201,,"45,50,000",Petrol,223.0,4
+BMW,BMW F900XR,895,103.25,,"12,55,000",Petrol,219.0,5
+BMW,BMW R 1250 RT,1254,134.1,,"24,95,000",Petrol,279.0,5
+Bounce,Bounce Infinity E1,0,,70,"1,15,605",EV,94.0,3.6
+Brixton-Motorcycles,Brixton Motorcycles Crossfire 500 X,486,46.9,,"4,74,000",Petrol,190.0,3.8
+Brixton-Motorcycles,Brixton Motorcycles Cromwell 1200,1222,81.8,,"7,84,000",Petrol,235.0,4.8
+Brixton-Motorcycles,Brixton Motorcycles Crossfire 500 XC,486,46.9,,"5,19,000",Petrol,195.0,
+Brixton-Motorcycles,Brixton Motorcycles Cromwell 1200 X,1222,81.8,,"9,10,000",Petrol,235.0,
+BSA,BSA Gold Star 650,652,45.6,28,"3,12,150",Petrol,201.0,4.6
+Ducati,Ducati Panigale V4,1103,213,,"29,99,000",Petrol,191.0,4.7
+Ducati,Ducati Panigale V4 R,998,215,14.5,"69,99,000",Petrol,193.5,4.9
+Ducati,Ducati SuperSport,937,108.62,,"16,05,700",Petrol,210.0,4.8
+Ducati,Ducati Streetfighter V4,1103,205,,"24,62,400",Petrol,201.0,4.8
+Ducati,Ducati Panigale V2,955,152.8,20,"20,67,757",Petrol,200.0,4.9
+Ducati,Ducati Monster,937,109.96,,"12,95,000",Petrol,188.0,4.7
+Ducati,Ducati Diavel V4,1158,166.28,,"25,92,441",Petrol,236.0,4.7
+Ducati,Ducati Scrambler Icon,803,71.87,,"9,96,700",Petrol,185.0,5
+Ducati,Ducati Streetfighter V2,955,150.59,,"18,50,200",Petrol,200.0,4.9
+Ducati,Ducati DesertX,937,108.6,,"18,33,200",Petrol,223.0,3.7
+Ducati,Ducati Multistrada V4,1158,167.62,,"21,48,000",Petrol,240.0,5
+Ducati,Ducati Hypermotard 950,937,112.6,,"16,00,500",Petrol,200.0,4.4
+Ducati,Ducati Scrambler 1100,1079,84.48,,"13,40,000",Petrol,206.0,4.9
+Ducati,Ducati Scrambler Nightshift,803,71.87,,"12,00,750",Petrol,191.0,5
+Ducati,Ducati Hypermotard 698 Mono,659,76.43,,"16,50,000",Petrol,159.0,1
+Ducati,Ducati Scrambler Full Throttle,803,71.87,,"12,60,000",Petrol,185.0,
+Ducati,Ducati Multistrada V4 RS,1103,180,,"38,42,836",Petrol,260.0,4.5
+Ducati,Ducati Multistrada V2,937,111.3,,"16,35,000",Petrol,222.0,5
+Evolet,Evolet Pony,0,,90,"55,799",EV,76.0,4.5
+Evolet,Evolet Derby,0,,90,"71,399",EV,76.0,4.4
+Ferrato,Ferrato Disruptor,0,,129,"1,54,999",EV,164.0,4.7
+Gemopai,Gemopai Ryder,0,,90,"70,822",EV,80.0,3.4
+Gemopai,Gemopai Astrid Lite,0,,90,"92,290",EV,95.0,2.8
+Gemopai,Gemopai Ryder SuperMax,0,,100,"79,999",EV,80.0,4.3
+Harley-Davidson,Harley-Davidson X440,440,27,34,"2,39,500",Petrol,190.5,4.8
+Harley-Davidson,Harley-Davidson Sportster S,1252,120.69,19,"16,48,938",Petrol,228.0,4.8
+Harley-Davidson,Harley-Davidson Fat Bob,1868,92.5,,"21,48,934",Petrol,306.0,4.9
+Harley-Davidson,Harley-Davidson Nightster,975,88.5,,"13,38,924",Petrol,221.0,4.6
+Harley-Davidson,Harley-Davidson Fat Boy,1868,93.87,,"25,68,921",Petrol,317.0,4.6
+Harley-Davidson,Harley-Davidson Road Glide,1923,107.2,,"41,78,915",Petrol,380.0,5
+Harley-Davidson,Harley-Davidson Breakout,1923,101.9,,"30,99,000",Petrol,310.0,4.2
+Harley-Davidson,Harley-Davidson PAN America 1250 Special,1252,150.19,,"24,63,776",Petrol,258.0,4
+Harley-Davidson,Harley-Davidson Street Glide,1923,107.2,,"38,78,915",Petrol,368.0,4.8
+Harley-Davidson,Harley-Davidson Heritage Classic,1868,93.87,,"27,18,961",Petrol,330.0,3
+Hop-Electric,Hop Electric OXO,0,,140,"1,33,995",EV,140.0,3.5
+Hop-Electric,Hop Electric LEO,0,,95,"84,360",EV,77.0,3
+Husqvarna,Husqvarna Vitpilen 250,249,30.57,34,"2,31,137",Petrol,163.8,4.9
+Husqvarna,Husqvarna Svartpilen 401,399,42.9,27.5,"2,98,114",Petrol,171.2,4.8
+Indian,Indian Chief Dark Horse,1890,,,"20,20,000",Petrol,304.0,4.6
+Indian,Indian Chief Bobber Dark Horse,1890,,,"21,39,925",Petrol,315.0,5
+Indian,Indian Super Chief Limited,1890,,,"22,82,155",Petrol,335.0,5
+iVOOMi,iVOOMi Jeet X,0,,120,"84,999",EV,94.0,3.4
+iVOOMi,iVOOMi S1,0,,110,"79,999",EV,84.0,4.4
+Jawa,Jawa 42 Bobber,334,29.51,30,"2,11,877",Petrol,185.0,4.6
+Jawa,Jawa 42,294.72,26.94,31.5,"1,74,895",Petrol,184.0,4.2
+Jawa,Jawa 42 FJ,334,28.77,30,"2,01,045",Petrol,184.0,4.7
+Jawa,Jawa Perak,334,30.2,30,"2,19,032",Petrol,185.0,4.6
+Jawa,Jawa 350,334,22.26,28,"1,98,000",Petrol,194.0,3.7
+Joy-e-bike,Joy e-bike Mihos,0,,130,"1,13,000",EV,110.0,3.7
+Joy-e-bike,Joy e-bike Wolf,0,,90,"72,000",EV,67.0,2.3
+Joy-e-bike,Joy e-bike Gen Nxt,0,,90,"70,000",EV,70.0,2.9
+Joy-e-bike,Joy e-bike Glob,0,,60,"70,000",EV,66.0,2.6
+Keeway,Keeway SR125,125,9.56,47,"1,22,999",Petrol,120.0,4.3
+Keeway,Keeway RR300,292.4,27.88,,"1,99,000",Petrol,165.0,4.7
+Keeway,Keeway V302C,298,29.09,33,"4,28,793",Petrol,167.0,4.3
+Keeway,Keeway SR250,223,15.78,35.5,"1,51,999",Petrol,120.0,3.6
+Keeway,Keeway K300 SF,292.4,27.8,37,"1,69,000",Petrol,151.0,4.6
+Keeway,Keeway K-Light 250V,249,18.4,,"2,49,046",Petrol,179.0,4.5
+Keeway,Keeway K300 R,292.4,27.1,,"2,64,952",Petrol,165.0,4.4
+Keeway,Keeway Sixties 300i,278.2,18.4,,"3,30,000",Petrol,146.0,5
+Keeway,Keeway Vieste 300,278.2,18.4,,"3,25,000",Petrol,147.0,3.9
+Kinetic-Green,Kinetic Green E Luna,0,,110,"69,990",EV,96.0,4.2
+Kinetic-Green,Kinetic Green Flex,0,,120,"1,09,874",EV,100.0,3.5
+Kinetic-Green,Kinetic Green Zing,0,,70,"67,990",EV,81.0,3.6
+Kinetic-Green,Kinetic Green Zulu,0,,104,"79,990",EV,93.0,3
+Lectrix,Lectrix SX25,0,,60,"54,999",EV,70.0,4.7
+Lectrix,Lectrix Nduro,0,,90,"1,01,620",EV,117.0,5
+Lectrix,Lectrix LXS 2.0,0,,98,"84,990",EV,100.0,
+Lectrix,Lectrix LXS 3.0,0,,120,"1,01,980",EV,134.0,
+Matter,Matter AERA,0,,172,"1,83,305",EV,168.0,4.4
+Moto-Guzzi,Moto Guzzi V85 TT,853,75.09,,"15,40,000",Petrol,230.0,5
+Moto-Morini,Moto Morini Seiemmezzo,649,54.24,,"4,99,131",Petrol,215.0,4
+Moto-Morini,Moto Morini X-Cape,649,59.17,,"5,99,000",Petrol,215.0,3.9
+Numeros-Motors,Numeros Motors Diplos,0,,140,"1,16,140",EV,137.0,4
+Oben,Oben Rorr EZ,0,,110,"99,992",EV,138.0,4.7
+Oben,Oben Rorr,0,,187,"1,49,999",EV,147.0,4.1
+Odysse,Odysse Evoqis,0,,90,"1,18,000",EV,150.0,3.9
+Odysse,Odysse Vader,0,,125,"1,61,574",EV,128.0,4.8
+Odysse,Odysse E2Go,0,,70,"71,100",EV,90.0,4.6
+Odysse,Odysse Racer,0,,75,"1,00,450",EV,107.0,
+Odysse,Odysse Trot,0,,75,"99,999",EV,110.0,
+Odysse,Odysse Hawk,0,,85,"99,400",EV,128.0,3
+Okaya,Okaya ClassIQ,0,,70,"59,999",EV,,3.7
+Okaya,Okaya Faast F4,0,,160,"1,09,999",EV,,3.8
+Okaya,Okaya Faast F3,0,,130,"1,04,999",EV,,5
+Okaya,Okaya Freedum,0,,75,"69,999",EV,,3.2
+Okaya,Okaya Motofaast,0,,130,"1,33,999",EV,,5
+Okaya,Okaya Faast F2F,0,,80,"79,999",EV,,
+Okaya,Okaya Faast F2B,0,,80,"89,999",EV,,3.3
+Okaya,Okaya Faast F2T,0,,80,"89,999",EV,,4.2
+Okinawa,Okinawa R30,0,,60,"61,998",EV,,3.3
+Okinawa,Okinawa Lite,0,,60,"69,087",EV,,4
+Okinawa,Okinawa Praise,0,,88,"85,223",EV,,2.6
+Okinawa,Okinawa OKHI-90,0,,160,"1,49,991",EV,,3.7
+Okinawa,Okinawa i-Praise,0,,139,"1,23,155",EV,,3.6
+Okinawa,Okinawa Ridge Plus,0,,84,"90,549",EV,,3.1
+Okinawa,Okinawa Dual 100,0,,149,"1,19,085",EV,,2
+Okinawa,Okinawa Ridge 100,0,,149,"1,15,311",EV,,5
+OLA,OLA S1 X,0,,108,"99,779",EV,105.0,4.6
+OLA,OLA S1 Z,0,,146,"59,999",EV,,4.7
+OLA,OLA Roadster,0,,151,"1,04,999",EV,,4.7
+OLA,OLA S1 Pro,0,,176,"1,44,355",EV,109.0,3.8
+OLA,OLA Roadster Pro,0,,316,"1,99,999",EV,,4.8
+OLA,OLA Roadster X,0,,140,"1,04,728",EV,127.0,4.7
+OLA,OLA Gig,0,,112,"39,999",EV,,4.7
+OLA,OLA S1 Air,0,,151,"1,25,885",EV,108.0,4.1
+OLA,OLA Roadster X Plus,0,,252,"1,34,728",EV,131.4,4.8
+OLA,OLA S1 Pro Gen 2,0,,195,"1,57,698",EV,116.0,4.1
+OLA,OLA S1 X Gen 2,0,,95,"93,698",EV,101.0,4.2
+OLA,OLA Gig+,0,,157,"49,999",EV,,4.5
+PURE-EV,PURE EV EPluto 7G,0,,101,"77,999",EV,76.0,2.3
+PURE-EV,PURE EV EcoDryft,0,,151,"1,00,012",EV,101.0,4.4
+PURE-EV,PURE EV Etryst 350,0,,171,"1,30,012",EV,120.0,3.6
+PURE-EV,PURE EV ETrance Neo,0,,101,"73,999",EV,86.0,3.1
+QJ-Motor,QJ Motor SRC 250,249,17.16,,"1,49,020",Petrol,163.0,4.5
+QJ-Motor,QJ Motor SRK 400,400,40.34,,"3,68,974",Petrol,186.0,4.8
+QJ-Motor,QJ Motor SRC 500,480,25.15,,"1,99,026",Petrol,205.0,4.3
+QJ-Motor,QJ Motor SRV 300,296,29.88,,"3,19,000",Petrol,164.0,4.4
+Quantum-Energy,Quantum Energy Milan,0,,100,"80,003",EV,86.0,4
+Quantum-Energy,Quantum Energy Bziness,0,,105,"95,009",EV,104.0,5
+Quantum-Energy,Quantum Energy Plasma,0,,100,"89,095",EV,98.0,
+Revolt,Revolt RV1,0,,100,"94,983",EV,108.0,4.4
+Revolt,Revolt RV400,0,,150,"1,42,934",EV,108.0,4
+Revolt,Revolt RV BlazeX,0,,150,"1,24,983",EV,113.0,4.6
+River,River Indie,0,,161,"1,43,001",EV,143.0,4.4
+Simple-Energy,Simple Energy One,0,,181,"1,39,999",EV,,4.1
+Ultraviolette,Ultraviolette Tesseract,0,,162,"1,45,000",EV,,4.8
+Ultraviolette,Ultraviolette F77 Mach 2,0,,211,"2,99,000",EV,197.0,4.6
+Ultraviolette,Ultraviolette Shockwave,0,,165,"1,75,000",EV,120.0,4.8
+Ultraviolette,Ultraviolette F77 SuperStreet,0,,211,"2,99,000",EV,197.0,5
+Vespa,Vespa 125,124.45,9.3,,"1,33,954",Petrol,115.0,4.3
+Vespa,Vespa VXL 125,124.45,9.65,40,"1,31,970",Petrol,115.0,3.5
+Vespa,Vespa SXL 150,149.5,10.64,35,"1,49,852",Petrol,115.0,4.2
+Vespa,Vespa ZX 125,124.45,9.65,45,"1,17,784",Petrol,115.0,4.4
+Vespa,Vespa SXL 125,124.45,9.65,40,"1,35,846",Petrol,115.0,4
+Vespa,Vespa S 150,149.5,11.2,,"1,51,783",Petrol,115.0,
+Vespa,Vespa VXL 150,149.5,10.64,41,"1,45,395",Petrol,115.0,4.4
+Vespa,Vespa S 125,124.45,9.3,,"1,37,832",Petrol,115.0,
+Vespa,Vespa 150,149.5,11.2,,"1,48,940",Petrol,115.0,1
+VIDA,VIDA VX2,0,,92,"99,490",EV,,4.7
+VIDA,VIDA V2,0,,94,"86,701",EV,116.0,4.4
+Yezdi,Yezdi Adventure,334,29.16,32.5,"2,16,888",Petrol,187.0,4.8
+Yezdi,Yezdi Roadster,334,29.23,28,"2,11,422",Petrol,194.0,4.3
+Yezdi,Yezdi Scrambler,334,28.7,26,"2,14,112",Petrol,192.0,3.9
+Yezdi,Yezdi Adventure [2024],334,29.6,30,"2,18,437",Petrol,187.0,4.7
+Yo,Yo Edge,0,,60,"61,991",EV,59.0,4.1
+Yo,Yo Drift,0,,60,"64,991",EV,59.0,3.6
+Zontes,Zontes 350R,348,38.2,35,"2,79,000",Petrol,180.0,4.6
+Zontes,Zontes 350T,348,38.2,30,"2,99,000",Petrol,196.0,4.7
+Zontes,Zontes 350X,348,38.2,,"2,40,039",Petrol,185.0,4.4
+Zontes,Zontes GK350,348,38.2,,"3,47,000",Petrol,188.0,4.6
